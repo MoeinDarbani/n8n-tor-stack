@@ -39,7 +39,7 @@ services:
 
   privoxy:
     build:
-      context: /opt/docker/stacks/n8n-tor-stack/privoxy
+      context: ./privoxy
       dockerfile: Dockerfile
 
     container_name: privoxy
@@ -58,7 +58,7 @@ services:
 
   tor:
     build:
-      context: /opt/docker/stacks/n8n-tor-stack/tor
+      context: ./tor
       dockerfile: Dockerfile
 
     container_name: tor-proxy
