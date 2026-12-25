@@ -27,7 +27,7 @@ services:
       - "5678:5678"
 
     volumes:
-      - /opt/docker/stacks/n8n-tor-stack/n8n/data:/home/node/.n8n
+      - ./n8n/data:/home/node/.n8n
 
     init: true
     restart: unless-stopped
